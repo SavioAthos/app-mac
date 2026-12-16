@@ -1,0 +1,6 @@
+# Cartelle di compilazione e file di sistema
+build/
+.build/
+.DS_Store
+*.zip
+!*/download/*.zip
