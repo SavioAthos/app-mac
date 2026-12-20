@@ -59,7 +59,7 @@ L'app non è ancora notarizzata da Apple. Dopo aver estratto lo zip, sposta **La
 
 In fondo alla finestra trovi il pulsante **Dona con PayPal**, oppure:
 
-[![Dona con PayPal](https://img.shields.io/badge/Dona%20con-PayPal-ffc439?logo=paypal&logoColor=003087&style=for-the-badge)](https://www.paypal.me/saviopatruno)
+[![Dona con PayPal](https://img.shields.io/badge/Dona%20con-PayPal-ffc439?logo=paypal&logoColor=003087&style=for-the-badge)](https://paypal.me/saviopatruno)
 
 ---
 

@@ -52,7 +52,7 @@ L'app non è ancora notarizzata da Apple. Dopo aver estratto lo zip, sposta **Va
 
 ValveDAC Studio è gratuito. In basso nella finestra trovi il pulsante giallo **Dona con PayPal**, oppure:
 
-[![Dona con PayPal](https://img.shields.io/badge/Dona%20con-PayPal-ffc439?logo=paypal&logoColor=003087&style=for-the-badge)](https://www.paypal.me/saviopatruno)
+[![Dona con PayPal](https://img.shields.io/badge/Dona%20con-PayPal-ffc439?logo=paypal&logoColor=003087&style=for-the-badge)](https://paypal.me/saviopatruno)
 
 ---
 
