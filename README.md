@@ -49,7 +49,7 @@ elenco delle periferiche USB e Thunderbolt con porta e velocità.
 Invia e ricevi file tra il Mac e iPhone, iPad e PC Windows, senza cavi.
 Dall'iPhone basta inquadrare un codice QR: niente app da installare. macOS 12 o successivo.
 
-**Scarica:** [Apple Silicon](https://github.com/SavioAthos/app-mac/raw/main/LampoShare/download/LampoShare-1.0.1-macOS-AppleSilicon.zip) · [Intel](https://github.com/SavioAthos/app-mac/raw/main/LampoShare/download/LampoShare-1.0.1-macOS-Intel.zip) · [Dettagli e anteprime](LampoShare/README.md)
+**Scarica:** [Apple Silicon](https://github.com/SavioAthos/app-mac/raw/main/LampoShare/download/LampoShare-1.0.1-macOS-AppleSilicon.dmg) · [Intel](https://github.com/SavioAthos/app-mac/raw/main/LampoShare/download/LampoShare-1.0.1-macOS-Intel.dmg) · [Dettagli e anteprime](LampoShare/README.md)
 
 </td>
 </tr>
@@ -61,7 +61,7 @@ Dall'iPhone basta inquadrare un codice QR: niente app da installare. macOS 12 o 
 Lettore audio Hi-Res con l'aspetto di un amplificatore a valvole: oscilloscopio, uscita bit-perfect con Core Audio,
 equalizzatore a 10 bande, preset automatici e Studio Mixer per voce e strumenti. macOS 12 o successivo.
 
-**Scarica:** [Apple Silicon](https://github.com/SavioAthos/app-mac/raw/main/ValveDACStudio/download/ValveDACStudio-1.1.0-macOS-AppleSilicon.zip) · [Intel](https://github.com/SavioAthos/app-mac/raw/main/ValveDACStudio/download/ValveDACStudio-1.1.0-macOS-Intel.zip) · [Dettagli e anteprime](ValveDACStudio/README.md)
+**Scarica:** [Apple Silicon](https://github.com/SavioAthos/app-mac/raw/main/ValveDACStudio/download/ValveDACStudio-1.1.0-macOS-AppleSilicon.dmg) · [Intel](https://github.com/SavioAthos/app-mac/raw/main/ValveDACStudio/download/ValveDACStudio-1.1.0-macOS-Intel.dmg) · [Dettagli e anteprime](ValveDACStudio/README.md)
 
 </td>
 </tr>
@@ -72,6 +72,8 @@ equalizzatore a 10 bande, preset automatici e Studio Mixer per voce e strumenti.
 ## Primo avvio
 
 Scegli **Apple Silicon** se nel menu Apple › *Informazioni su questo Mac* leggi "Chip Apple M…", altrimenti **Intel**.
+
+Apri il file `.dmg` e trascina l'app sulla cartella *Applications*.
 
 Le app non sono ancora notarizzate da Apple: la prima volta fai **clic destro sull'app → Apri**
 (su macOS 15 Sequoia: *Impostazioni di Sistema › Privacy e sicurezza › Apri comunque*),

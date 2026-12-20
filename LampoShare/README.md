@@ -3,8 +3,9 @@
 <p align="center">Invia e ricevi file tra il Mac e iPhone, iPad e PC Windows, senza cavi.</p>
 
 <p align="center">
-<a href="https://github.com/SavioAthos/app-mac/raw/main/LampoShare/download/LampoShare-1.0.1-macOS-AppleSilicon.zip"><b>⬇ Scarica per Apple Silicon (M1, M2, M3, M4…)</b></a><br>
-<a href="https://github.com/SavioAthos/app-mac/raw/main/LampoShare/download/LampoShare-1.0.1-macOS-Intel.zip"><b>⬇ Scarica per Mac Intel</b></a>
+<a href="https://github.com/SavioAthos/app-mac/raw/main/LampoShare/download/LampoShare-1.0.1-macOS-AppleSilicon.dmg"><b>⬇ Scarica per Apple Silicon (M1, M2, M3, M4…)</b></a><br>
+<a href="https://github.com/SavioAthos/app-mac/raw/main/LampoShare/download/LampoShare-1.0.1-macOS-Intel.dmg"><b>⬇ Scarica per Mac Intel</b></a><br>
+<sub>Preferisci lo zip? <a href="https://github.com/SavioAthos/app-mac/raw/main/LampoShare/download/LampoShare-1.0.1-macOS-AppleSilicon.zip">Apple Silicon</a> · <a href="https://github.com/SavioAthos/app-mac/raw/main/LampoShare/download/LampoShare-1.0.1-macOS-Intel.zip">Intel</a></sub>
 </p>
 
 Non sai quale scegliere? Menu Apple › *Informazioni su questo Mac*: se alla voce *Chip* c'è "Apple M…" scarica Apple Silicon, se c'è "Processore Intel…" scarica Intel.
@@ -50,7 +51,7 @@ macOS 12 Monterey o successivo, Mac con chip Apple oppure Intel.
 
 ## Primo avvio
 
-L'app non è ancora notarizzata da Apple. Dopo aver estratto lo zip, sposta **LampoShare** in *Applicazioni*, poi:
+Apri il file `.dmg` e trascina **LampoShare** sulla cartella *Applications*. L'app non è ancora notarizzata da Apple, quindi la prima volta:
 - fai **clic destro sull'app → Apri → Apri**;
 - su macOS 15 Sequoia, se non compare il pulsante, vai in *Impostazioni di Sistema › Privacy e sicurezza* e premi **Apri comunque**;
 - oppure, nel Terminale: `xattr -cr /Applications/LampoShare.app`
