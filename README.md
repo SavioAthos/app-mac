@@ -8,7 +8,7 @@ Programmi gratuiti per Mac Intel e Apple Silicon, creati da Savio Patruno™.
 
 <table>
 <tr>
-<td width="140" align="center">🗜️</td>
+<td width="140" align="center"><img src="Estrattore/immagini/Icona-Estrattore.png" width="110" alt="Icona Estrattore"></td>
 <td>
 
 ### [Estrattore](Estrattore/README.md) · versione 1.0.0
@@ -25,7 +25,7 @@ danneggiati con i file `.rev`, `.par2` e il recovery record. Interfaccia in vetr
 
 <table>
 <tr>
-<td width="140" align="center">🛩️</td>
+<td width="140" align="center"><img src="MacTweaks/Icon.png" width="110" alt="Icona MacTweaks"></td>
 <td>
 
 ### [MacTweaks](MacTweaks/README.md) · versione 1.2
@@ -51,6 +51,8 @@ Dall'iPhone basta inquadrare un codice QR: niente app da installare. macOS 12 o 
 
 **Scarica:** [Apple Silicon](https://github.com/SavioAthos/app-mac/raw/main/LampoShare/download/LampoShare-1.0.1-macOS-AppleSilicon.dmg) · [Intel](https://github.com/SavioAthos/app-mac/raw/main/LampoShare/download/LampoShare-1.0.1-macOS-Intel.dmg) · [Dettagli e anteprime](LampoShare/README.md)
 
+<a href="LampoShare/README.md"><img src="LampoShare/immagini/Anteprima-Condividi.png" width="520" alt="Anteprima di LampoShare"></a>
+
 </td>
 </tr>
 <tr>
@@ -62,6 +64,8 @@ Lettore audio Hi-Res con l'aspetto di un amplificatore a valvole: oscilloscopio,
 equalizzatore a 10 bande, preset automatici e Studio Mixer per voce e strumenti. macOS 12 o successivo.
 
 **Scarica:** [Apple Silicon](https://github.com/SavioAthos/app-mac/raw/main/ValveDACStudio/download/ValveDACStudio-1.1.0-macOS-AppleSilicon.dmg) · [Intel](https://github.com/SavioAthos/app-mac/raw/main/ValveDACStudio/download/ValveDACStudio-1.1.0-macOS-Intel.dmg) · [Dettagli e anteprime](ValveDACStudio/README.md)
+
+<a href="ValveDACStudio/README.md"><img src="ValveDACStudio/immagini/Anteprima-Mac.png" width="520" alt="Anteprima di ValveDAC Studio"></a>
 
 </td>
 </tr>

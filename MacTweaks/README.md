@@ -1,3 +1,5 @@
+<p align="center"><img src="Icon.png" width="128" alt="Icona MacTweaks"></p>
+
 # MacTweaks
 
 Pannello di controllo per macOS 26 Tahoe (compatibile da macOS 13) con interruttori a levetta per Gatekeeper e per le impostazioni nascoste di Finder, Dock, tastiera, schermo e finestre.

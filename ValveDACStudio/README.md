@@ -16,6 +16,10 @@ Non sai quale scegliere? Menu Apple › *Informazioni su questo Mac*: se alla vo
 |---|---|
 | ![Finestra principale](immagini/Anteprima-Mac.png) | ![Studio Mixer](immagini/Anteprima-Studio-Mixer.png) |
 
+| Tema "Apple Chiaro" | Tema "Noce Classico" |
+|---|---|
+| ![Tema Apple Chiaro](immagini/Anteprima-Apple-Chiaro.png) | ![Tema Noce Classico](immagini/Anteprima-Noce-Classico.png) |
+
 ## Cosa fa
 
 - **POWER**: alza la levetta e le valvole si scaldano.

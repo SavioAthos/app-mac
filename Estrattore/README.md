@@ -1,3 +1,5 @@
+<p align="center"><img src="immagini/Icona-Estrattore.png" width="128" alt="Icona Estrattore"></p>
+
 # Estrattore per macOS
 
 **Created by Savio™**
