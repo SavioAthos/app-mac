@@ -12,7 +12,12 @@ Pannello di controllo per macOS 26 Tahoe (compatibile da macOS 13) con interrutt
 - Strumenti per singola app: rimozione quarantena e ri-firma ad-hoc
 - Registro delle operazioni, ripristino dei predefiniti, pagina Informazioni, donazione PayPal
 
-## Installazione
+## Scarica
+[**⬇ MacTweaks 1.2 per macOS (DMG)**](https://github.com/SavioAthos/app-mac/raw/main/MacTweaks/download/MacTweaks-1.2-macOS.dmg). Un solo file funziona su Mac Apple Silicon e Intel, con macOS 13 o successivo ([versione zip](https://github.com/SavioAthos/app-mac/raw/main/MacTweaks/download/MacTweaks-1.2-macOS.zip)).
+
+Apri il DMG e trascina **MacTweaks** sulla cartella *Applications*. L'app non è notarizzata da Apple, quindi la prima volta fai clic destro → Apri (su macOS 15 o successivo: *Impostazioni di Sistema › Privacy e sicurezza › Apri comunque*).
+
+## Compilare dai sorgenti
 ```sh
 xcode-select --install   # una sola volta
 git clone https://github.com/SavioAthos/app-mac && cd app-mac/MacTweaks

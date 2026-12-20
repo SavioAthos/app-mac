@@ -32,7 +32,7 @@ danneggiati con i file `.rev`, `.par2` e il recovery record. Interfaccia in vetr
 Pannello con interruttori a levetta per Gatekeeper e per le impostazioni nascoste di macOS. Monitor in tempo reale di CPU, RAM e GPU,
 elenco delle periferiche USB e Thunderbolt con porta e velocità.
 
-[Dettagli e istruzioni per compilare](MacTweaks/README.md)
+**Scarica:** [MacTweaks 1.2 (Apple Silicon e Intel)](https://github.com/SavioAthos/app-mac/raw/main/MacTweaks/download/MacTweaks-1.2-macOS.dmg) · [Dettagli](MacTweaks/README.md)
 
 </td>
 </tr>
