@@ -1,3 +1,4 @@
+// Estrattore™ — © 2026 Savio Patruno. Tutti i diritti riservati.
 import Foundation
 
 /// Riparazione automatica di archivi danneggiati o incompleti.

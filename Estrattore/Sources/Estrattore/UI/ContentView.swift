@@ -1,3 +1,4 @@
+// Estrattore™ — © 2026 Savio Patruno. Tutti i diritti riservati.
 import SwiftUI
 import AppKit
 
@@ -38,6 +39,7 @@ struct ContentView: View {
             DestinationSheet(task: task)
                 .environmentObject(store)
         }
+        .donationConfirmation()
         .animation(.spring(response: 0.45, dampingFraction: 0.85), value: store.tasks.count)
     }
 }

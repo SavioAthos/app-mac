@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Compila Estrattore come app universale (Apple Silicon + Intel) e la impacchetta.
 # Requisiti: macOS 13+, Xcode o Command Line Tools con Swift 5.9+ (Xcode 26 per Liquid Glass).
-#   ./scripts/build_app.sh            → build/Estrattore.app + build/Estrattore-1.0.0-universal.zip
+#   ./scripts/build_app.sh            → build/Estrattore.app + build/Estrattore-<versione>-macOS.dmg
 #   SKIP_TOOLS=1 ./scripts/build_app.sh   → senza scaricare 7-Zip/RAR (userà quelli di Homebrew)
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -25,6 +25,7 @@ X86_BIN="$(swift build -c release --triple x86_64-apple-macosx13.0 --scratch-pat
 echo "==> Creazione del bundle"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources/bin"
 lipo -create "$ARM_BIN" "$X86_BIN" -output "$APP/Contents/MacOS/$APP_NAME"
+strip -x "$APP/Contents/MacOS/$APP_NAME" || true   # toglie i simboli di debug
 cp Resources/Info.plist "$APP/Contents/Info.plist"
 printf 'APPL????' > "$APP/Contents/PkgInfo"
 
@@ -44,10 +45,18 @@ echo "==> Verifica"
 lipo -info "$APP/Contents/MacOS/$APP_NAME"
 codesign --verify --verbose=1 "$APP" || true
 
-echo "==> Archivio zip"
-ditto -c -k --keepParent "$APP" "$OUT/$APP_NAME-$VERSION-universal.zip"
+echo "==> Immagine disco DMG"
+DMG="$OUT/$APP_NAME-$VERSION-macOS.dmg"
+STAGE="$OUT/dmg"
+mkdir -p "$STAGE"
+cp -R "$APP" "$STAGE/"
+ln -s /Applications "$STAGE/Applications"
+cp "$ROOT/Resources/LICENZA.txt" "$STAGE/LICENZA.txt"
+hdiutil create -volname "$APP_NAME $VERSION" -srcfolder "$STAGE" -ov -format UDZO -imagekey zlib-level=9 "$DMG"
+rm -rf "$STAGE"
+hdiutil verify "$DMG"
 
 echo ""
-echo "Fatto: $APP"
-echo "Per installarla: trascina Estrattore.app in /Applicazioni."
+echo "Fatto: $DMG"
+echo "Per installarla: apri il DMG e trascina Estrattore sulla cartella Applications."
 echo "Al primo avvio: clic destro → Apri (l'app è firmata ad-hoc, non notarizzata)."

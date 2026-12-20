@@ -1,3 +1,4 @@
+// Estrattore™ — © 2026 Savio Patruno. Tutti i diritti riservati.
 import Foundation
 
 /// Esegue un programma esterno leggendo l'output in tempo reale. Annullabile.

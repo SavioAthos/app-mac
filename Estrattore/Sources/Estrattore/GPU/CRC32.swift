@@ -1,3 +1,4 @@
+// Estrattore™ — © 2026 Savio Patruno. Tutti i diritti riservati.
 import Foundation
 
 /// CRC32 (IEEE 802.3, polinomio riflesso 0xEDB88320), lo stesso usato da ZIP, 7z e RAR.

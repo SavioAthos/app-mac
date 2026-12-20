@@ -1,3 +1,4 @@
+// Estrattore™ — © 2026 Savio Patruno. Tutti i diritti riservati.
 import SwiftUI
 
 /// Monitor in tempo reale di CPU, GPU e RAM.

@@ -1,3 +1,4 @@
+// Estrattore™ — © 2026 Savio Patruno. Tutti i diritti riservati.
 import SwiftUI
 import Metal
 
@@ -54,7 +55,7 @@ struct AboutView: View {
                 .frame(maxWidth: .infinity, alignment: .leading)
 
                 VStack(alignment: .leading, spacing: 4) {
-                    Text("\(Branding.author) · Donazioni PayPal: \(Branding.paypalEmail)")
+                    Text("\(Branding.author) · \(Branding.copyright) Software proprietario: vietate copia, modifica e ridistribuzione senza autorizzazione dell'autore.")
                         .font(.caption).foregroundStyle(.secondary)
                     Text("Componenti di terze parti").font(.headline)
                     Text("7-Zip © Igor Pavlov (GNU LGPL + restrizione unRAR) · UnRAR e RAR © Alexander Roshal (licenza UnRAR freeware / RAR shareware) · par2cmdline (GPL) · libarchive bsdtar (BSD).")

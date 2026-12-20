@@ -1,3 +1,4 @@
+// Estrattore™ — © 2026 Savio Patruno. Tutti i diritti riservati.
 import SwiftUI
 import AppKit
 
@@ -7,6 +8,7 @@ struct EstrattoreApp: App {
     @StateObject private var store = AppStore.shared
     @StateObject private var monitor = SystemMonitor.shared
     @AppStorage(PrefKey.appearance) private var appearance = AppearanceMode.sistema.rawValue
+    @AppStorage(Branding.donatedKey) private var hasDonated = false
 
     private var scheme: ColorScheme? { AppearanceMode(rawValue: appearance)?.colorScheme }
 
@@ -19,7 +21,7 @@ struct EstrattoreApp: App {
                 .frame(minWidth: 1000, minHeight: 660)
         }
         .windowStyle(.hiddenTitleBar)
-        .commands { AppCommands() }
+        .commands { AppCommands(hasDonated: hasDonated) }
 
         Window("Informazioni su Estrattore", id: "about") {
             AboutView()
@@ -40,11 +42,14 @@ struct EstrattoreApp: App {
 
 struct AppCommands: Commands {
     @Environment(\.openWindow) private var openWindow
+    var hasDonated: Bool
 
     var body: some Commands {
         CommandGroup(replacing: .appInfo) {
             Button("Informazioni su Estrattore") { openWindow(id: "about") }
-            Button("Dona con PayPal…") { Branding.openDonation() }
+            if !hasDonated {
+                Button("Dona con PayPal…") { Branding.openDonation() }
+            }
         }
         CommandGroup(replacing: .newItem) {
             Button("Apri archivi…") { AppStore.shared.openFilesPanel() }

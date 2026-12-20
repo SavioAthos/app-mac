@@ -1,3 +1,4 @@
+// Estrattore™ — © 2026 Savio Patruno. Tutti i diritti riservati.
 import Foundation
 
 /// Programmi esterni usati come motori di estrazione/riparazione.

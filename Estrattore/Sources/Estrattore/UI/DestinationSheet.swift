@@ -1,3 +1,4 @@
+// Estrattore™ — © 2026 Savio Patruno. Tutti i diritti riservati.
 import SwiftUI
 
 /// Chiede dove estrarre: propone una cartella di default (creata all'avvio) e permette di cambiarla.

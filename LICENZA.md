@@ -12,9 +12,12 @@ Autore e titolare: Savio Patruno(TM)
 1. Savio Patruno concede all'utente una licenza gratuita, non esclusiva e
    non trasferibile per installare e usare Estrattore su computer di sua
    proprietà.
-2. Il nome Estrattore, l'icona e la grafica dell'interfaccia sono opere
-   di Savio Patruno. Non è consentito ridistribuire versioni modificate
-   presentandole come originali.
+2. Estrattore è software proprietario, protetto dalle leggi sul diritto
+   d'autore (L. 633/1941) e dai trattati internazionali. Il codice, il
+   nome Estrattore, l'icona e la grafica dell'interfaccia sono opere di
+   Savio Patruno. Senza autorizzazione scritta dell'autore è vietato
+   copiare, modificare, decompilare, disassemblare, vendere, noleggiare
+   o ridistribuire il software, in tutto o in parte.
 3. Il software è fornito "così com'è", senza garanzie. L'autore non è
    responsabile di perdite di dati derivanti da un uso improprio.
 4. Estrattore usa programmi di terze parti, soggetti alle licenze dei

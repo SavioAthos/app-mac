@@ -1,3 +1,4 @@
+// Estrattore™ — © 2026 Savio Patruno. Tutti i diritti riservati.
 import Foundation
 
 /// Riconosce gli archivi, raggruppa i volumi e trova automaticamente i file .rev e .par2.
