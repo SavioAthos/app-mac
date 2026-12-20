@@ -19,14 +19,6 @@ Pannello di controllo per macOS 26 Tahoe (compatibile da macOS 13) con interrutt
 
 Apri il DMG e trascina **MacTweaks** sulla cartella *Applications*. L'app non è notarizzata da Apple, quindi la prima volta fai clic destro → Apri (su macOS 15 o successivo: *Impostazioni di Sistema › Privacy e sicurezza › Apri comunque*).
 
-## Compilare dai sorgenti
-```sh
-xcode-select --install   # una sola volta
-git clone https://github.com/SavioAthos/app-mac && cd app-mac/MacTweaks
-./build.sh               # crea MacTweaks.app
-```
-In alternativa: `swiftc -parse-as-library -O -o MacTweaks MacTweaks.swift && ./MacTweaks`
-
 ## Disclaimer
 Software fornito «così com'è», senza garanzie. Alcune funzioni riducono la protezione del Mac (per esempio Gatekeeper): l'uso è a tuo esclusivo rischio; fai un backup prima di modificare impostazioni importanti. Apple, macOS, Thunderbolt, USB e PayPal sono marchi dei rispettivi proprietari; il progetto non è affiliato ad Apple. Il testo completo è nella pagina Informazioni dell'app.
 
