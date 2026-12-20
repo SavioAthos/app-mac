@@ -23,6 +23,23 @@ danneggiati con i file `.rev`, `.par2` e il recovery record. Interfaccia in vetr
 
 ---
 
+<table>
+<tr>
+<td width="140" align="center">🛩️</td>
+<td>
+
+### [MacTweaks](MacTweaks/README.md) · versione 1.2
+Pannello con interruttori a levetta per Gatekeeper e per le impostazioni nascoste di macOS. Monitor in tempo reale di CPU, RAM e GPU,
+elenco delle periferiche USB e Thunderbolt con porta e velocità.
+
+[Dettagli e istruzioni per compilare](MacTweaks/README.md)
+
+</td>
+</tr>
+</table>
+
+---
+
 ## Primo avvio
 
 Le app non sono ancora notarizzate da Apple: la prima volta fai **clic destro sull'app → Apri**,
@@ -36,7 +53,7 @@ xattr -cr /Applications/Estrattore.app
 
 Le app sono gratuite. Se ti sono utili puoi offrire una donazione libera con PayPal:
 
-[![Dona con PayPal](https://img.shields.io/badge/Dona%20con-PayPal-ffc439?logo=paypal&logoColor=003087&style=for-the-badge)](https://www.paypal.com/donate?business=saviopatruno%40gmail.com&currency_code=EUR&item_name=Sostieni%20le%20app%20di%20Savio%20Patruno)
+[![Dona con PayPal](https://img.shields.io/badge/Dona%20con-PayPal-ffc439?logo=paypal&logoColor=003087&style=for-the-badge)](https://www.paypal.me/saviopatruno)
 
 ## Licenza
 
